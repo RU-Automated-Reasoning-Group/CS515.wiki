@@ -12,6 +12,12 @@ This course consists of lectures, reading and reviewing research papers, and a f
   * Project presentation: 10%
   * Final code & report: 20%
 
+## Assignment late penalties
+
+We are flexible about submitting assignments late. Unless otherwise specified, assignments may be turned in late with the following penalties applied to the score received. Homework and programming assignments will be accepted up to 4 days late, but at a penalty. The penalty is 5% for one day late, 15% for two days late, 30% for 3 days late, and 50% for 4 days late.
+
+Late penalties may be avoided or reduced by obtaining an extension on the assignment. However, any extensions must be approved by the instructor at least two days before the due date—last-minute extensions will not be granted except in exceptional circumstances. Extension requests should be made via email; copying all group members on the request. They should include a description of why an extension is being requested.
+
 ## Paper Reviews
 
 Most work in this class consists of reading research papers. We will cover one paper per week. For each paper, you are required to write a review.
