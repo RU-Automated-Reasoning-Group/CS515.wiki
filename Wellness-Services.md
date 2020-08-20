@@ -1,3 +1,5 @@
+# Student Wellness Services
+
 Counseling, ADAP & Psychiatric Services (CAPS)<br>
 
 **(848) 932-7884 / 17 Senior Street, New Brunswick, NJ 08901/ http://health.rutgers.edu/medical-counseling-services/counseling/**
