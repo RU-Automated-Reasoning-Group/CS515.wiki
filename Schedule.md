@@ -1,4 +1,4 @@
-# Syllabus is subject to change.
+# Schedule (subject to change).
 
 |               | Class Topic / Reading Assignment | Project milestone |
 |:-------------:| ----- | :-------:|
