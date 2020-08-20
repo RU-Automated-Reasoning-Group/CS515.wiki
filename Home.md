@@ -1,5 +1,6 @@
 # CS 515: Programming Languages and Compilers
 
+**Instructor:** He Zhu <br>
 **Time:** Mondays 12:00-3:00 PM <br>
 **Location:** Zoom <br>
 **Office Hours:** Monday 3:00-4:00 PM <br>
