@@ -18,7 +18,7 @@ Rutgers University takes academic dishonesty very seriously. By enrolling in thi
 
 + Sabotaging another student’s work in doubt, please consult the instructor
 
-Please review [Academic Integrity Policy](http://nbacademicintegrity.rutgers.edu/home/academic-integrity-policy/)
+Please review [Academic Integrity Policy](http://nbacademicintegrity.rutgers.edu/home/academic-integrity-policy/) and [Resources for Students](http://nbacademicintegrity.rutgers.edu/home-2/for-students/)
 
 ## Honor pledge:
 
