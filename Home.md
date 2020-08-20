@@ -8,4 +8,24 @@ This course is a comprehensive introduction to program synthesis: an emerging ar
 
 There is no Piazza page for this course. To ask a question, use the issue tracker.
 
+## Academic Integrity
 
+Rutgers University takes academic dishonesty very seriously. By enrolling in this course, you assume responsibility for familiarizing yourself with the Academic Integrity Policy and the possible penalties (including suspension and expulsion) for violating the policy. As per the policy, all suspected violations will be reported to the Office of Student Conduct. Academic dishonesty includes (but is not limited to):
+
++ Cheating
+
++ Plagiarism
+
++ Aiding others in committing a violation or allowing others to use your work
+
++ Failure to cite sources correctly
+
++ Fabrication
+
++ Using another person’s ideas or words without attribution–re-using a previous assignment
+
++ Unauthorized collaboration
+
++ Sabotaging another student’s work in doubt, please consult the instructor
+
+Please review 
