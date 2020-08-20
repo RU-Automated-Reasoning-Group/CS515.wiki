@@ -19,3 +19,9 @@ Rutgers University takes academic dishonesty very seriously. By enrolling in thi
 + Sabotaging another student’s work in doubt, please consult the instructor
 
 Please review [Academic Integrity Policy](http://nbacademicintegrity.rutgers.edu/home/academic-integrity-policy/)
+
+## Honor pledge:
+
+All students will need to sign the Rutgers Honor Pledge on every major exam, assignment, or other assessment as follows:
+
+**On my honor, I have neither received nor given any unauthorized assistance on this examination (assignment, paper, quiz, etc.).**
