@@ -3,14 +3,15 @@ This course consists of lectures, reading and reviewing research papers, and a f
 ## Grading
 
 * Paper reviews: 30%
-  * 6 papers, 5% each
-  * 2 optional papers 
+  * 6 papers (out of 8), 5% each
+* Paper presentation: 10%
+  * 1h presentation of a recent paper.
 * Programming assignments: 30%
   * 3 assignments, 10% each
-* Final Project: 40%
-  * 1-page project proposal: 10%
+* Final Project: 30%
+  * 1-page project proposal: 5%
   * Project presentation: 10%
-  * Final code & report: 20%
+  * Final code & report: 15%
 
 ## Assignment late penalties
 
@@ -32,7 +33,7 @@ The reviews must be submitted through the EasyChair conference management system
 
 ## Final Project
 
-The goal of the project is to gain an in-depth understanding of the techniques presented in the course by re-implementing them, applying them to a new domain, or extending them. A list of possible project topics is available [[here|Project Ideas]]. You can also suggest your own project, pending instructor approval. If you are already working on a research project that fits the theme of this course, feel free to use this as your final project (but please let us know). If you are taking another 291, feel free to propose a single cross-project for both courses.
+The goal of the project is to gain an in-depth understanding of the techniques presented in the course by re-implementing them, applying them to a new domain, or extending them. A list of possible project topics is available [[here|Project Ideas]]. You can also suggest your own project, pending instructor approval. If you are already working on a research project that fits the theme of this course, feel free to use this as your final project (but please let us know).
 
 Projects are expected to be done in teams of **one or two**. The scope of the project should be commensurate with the size of the team and whether this is a cross-project for multiple courses. 
 
