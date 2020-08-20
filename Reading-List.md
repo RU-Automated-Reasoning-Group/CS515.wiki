@@ -3,55 +3,55 @@
 ### Week 2: EUSolver
 Rajeev Alur, Arjun Radhakrishna, Abhishek Udupa: [Scaling Enumerative Program Synthesis via Divide and Conquer](https://arjunradhakrishna.github.io/publications/tacas2017.pdf). TACAS'17
 
-**Questions:**
+<!-- **Questions:**
 - What does EUSolver use as behavioral constraints? Structural constraint? Search strategy?
 - What are the main two pruning/decomposition techniques EUSolver uses to speed up the search? What enables these techniques?
-- What would a naive alternative to decision tree learning be for synthesizing branch conditions? What are the disadvantages of this alternative?
+- What would a naive alternative to decision tree learning be for synthesizing branch conditions? What are the disadvantages of this alternative? -->
 
 ### Week 3: Euphony
 
 Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Program Synthesis usingLearned Probabilistic Models](https://www.cis.upenn.edu/~alur/PLDI18.pdf). PLDI'18
 
-**Questions:**
+<!-- **Questions:**
 - What does Euphony use as behavioral constraints? Structural constraint? Search strategy? How are they different from EUSolver?
 
 - Consider Fig 2b, where the synthesizer is unrolling the sentential form `Rep(x,"-",S)`. When the search is guided by a PHOG, it considers the weighted productions shown in Fig 2a (top). What would these productions look like if we replaced the PHOG with a PCGF? With 3-grams? Do you think these other probabilistic models would work as well as a PHOG?
 
 - Consider Example 3.2. Explain in English the intuitive meaning of `h(S) = 0.1` and why it is the case.
 
-- Consider Theorem 3.7. Give an example of sentential forms `n_i`, `n_j` and set of points `pts` such that `n_i` and `n_j` are equivalent on `pts` but not weakly equivalent.
+- Consider Theorem 3.7. Give an example of sentential forms `n_i`, `n_j` and set of points `pts` such that `n_i` and `n_j` are equivalent on `pts` but not weakly equivalent. -->
 
 ### Week 4: BlinkFill
 
 Rishabh Singh: [BlinkFill: Semisupervised Programming By Example for Syntactic String Transformations](http://www.vldb.org/pvldb/vol9/p816-singh.pdf). VLDB'16
 
-**Questions:**
+<!-- **Questions:**
 - What does BlinkFill use as behavioral constraints? Structural constraints? Search strategy?
 - What is the main technical insight of BlinkFill wrt FlashFill?
 - Write a program in the BlinkFill DSL (`L_s`) that extracts conference acronyms and years; the program should satisfy the following examples:
     - "Programming Language Design and Implementation (PLDI), 2019, Phoenix AZ" -> "PLDI 2019"
     - "Principles of Programming Languages (POPL), 2020, New Orleans LA" -> "POPL 2020",    
-- As described in the paper, the position expressions of the BlinkFill DSL only support matching a single token from Table 1, e.g. `C`. Could we extend the algorithm to support sequences of tokens, e.g. `C ws $` to match caps followed by whitespace follows by end of string? How would this change the construction and intersection of input data graphs (use Fig 6 as an example).
+- As described in the paper, the position expressions of the BlinkFill DSL only support matching a single token from Table 1, e.g. `C`. Could we extend the algorithm to support sequences of tokens, e.g. `C ws $` to match caps followed by whitespace follows by end of string? How would this change the construction and intersection of input data graphs (use Fig 6 as an example). -->
 
 ### Week 5: Brahma
 
 Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis of loop-free programs](http://www.csl.sri.com/users/tiwari/papers/pldi2011-bitvector.pdf). PLDI'11
 
-**Questions:**
+<!-- **Questions:**
 - What does Brahma use as behavioral constraints / user interaction mode? Structural constraints? Search strategy?
 -  Is it possible to specify Brahma's structural constraints in the SyGuS format (as a grammar)? Is yes, show a small example. If no, explain why.
-- Consider the following modification of Brahma's synthesis problem: you are given `N` components, but your program is only allowed to use any `K` of them (for a fixed `K <= N`). How would you modify the SMT encoding in section 5 to enforce this restriction?
+- Consider the following modification of Brahma's synthesis problem: you are given `N` components, but your program is only allowed to use any `K` of them (for a fixed `K <= N`). How would you modify the SMT encoding in section 5 to enforce this restriction? -->
 
 ### Week 6: Sketch
 Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/10.1007%2Fs10009-012-0249-7.pdf). STTT’13
 
-**Questions:**
+<!-- **Questions:**
 - What does Sketch use as behavioral constraints? Structural constraints? Search strategy?
 - Compare structural constraints of Sketch with those in SyGuS (i.e. CFGs) and in Brahma; which of those are more expressive?
 - Consider extending the Sketch language with a new command, `abort`, that makes the program fail unconditionally. What should the denotational semantics of this command be, i.e. <a href="https://www.codecogs.com/eqnedit.php?latex=\mathcal{C}[[abort]]^{\tau}\langle&space;\sigma,&space;\Phi\rangle&space;=&space;?" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathcal{C}[[abort]]^{\tau}\langle&space;\sigma,&space;\Phi\rangle&space;=&space;?" title="\mathcal{C}[[abort]]^{\tau}\langle \sigma, \Phi\rangle = ?" /></a>
-- Give an example of a *satisfiable* synthesis constraint that violates the Bounded Observation Hypothesis, and hence cannot be efficiently solved by CEGIS. More precisely, give an example of a formula *Q(c, x)*, where *c*, *x* are bit-vectors of size *n*, such that solving the constraint <a href="https://www.codecogs.com/eqnedit.php?latex=\exists&space;c.\forall&space;x.&space;Q(c,x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\exists&space;c.\forall&space;x.&space;Q(c,x)" title="\exists c.\forall x. Q(c,x)" /></a> in the worst case would require <a href="https://www.codecogs.com/eqnedit.php?latex=2^n" target="_blank"><img src="https://latex.codecogs.com/gif.latex?2^n" title="2^n" /></a> CEGIS iterations. 
+- Give an example of a *satisfiable* synthesis constraint that violates the Bounded Observation Hypothesis, and hence cannot be efficiently solved by CEGIS. More precisely, give an example of a formula *Q(c, x)*, where *c*, *x* are bit-vectors of size *n*, such that solving the constraint <a href="https://www.codecogs.com/eqnedit.php?latex=\exists&space;c.\forall&space;x.&space;Q(c,x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\exists&space;c.\forall&space;x.&space;Q(c,x)" title="\exists c.\forall x. Q(c,x)" /></a> in the worst case would require <a href="https://www.codecogs.com/eqnedit.php?latex=2^n" target="_blank"><img src="https://latex.codecogs.com/gif.latex?2^n" title="2^n" /></a> CEGIS iterations. -->
 
-### Week 7: Synquid
+<!-- ### Week 7: Synquid
 Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Polymorphic Refinement Types](https://cseweb.ucsd.edu/~npolikarpova/publications/pldi16.pdf). PLDI’16
 
 **Questions:**
@@ -60,33 +60,33 @@ Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Pol
 - Can Synquid's Round-Trip Type Checking discard the following incomplete terms? Explain how or why not.  
   1. `inc ?? :: {Int | ν = 5}`, where `inc :: x:Int -> {Int | ν = x + 1}`
   1. `duplicate ?? :: {List Int | len ν = 5}`, where `duplicate :: xs:List a -> {List a | len ν = 2*(len xs)}`
-  1. `nats ?? :: List Pos`, where `nats :: n:Nat -> {List Nat| len ν = n}`, `Nat = {Int | ν >= 0}`, `Pos = {Int | ν > 0}` 
-- Compare Synquid's condition abduction mechanism to the one from EUSolver.
+  1. `nats ?? :: List Pos`, where `nats :: n:Nat -> {List Nat| len ν = n}`, `Nat = {Int | ν >= 0}`, `Pos = {Int | ν > 0}`
+- Compare Synquid's condition abduction mechanism to the one from EUSolver. -->
 
-### Week 8: SuSLik
+<!-- ### Week 8: SuSLik
 Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating Programs](https://cseweb.ucsd.edu/~npolikarpova/publications/suslik.pdf). POPL’19
 
 **Questions:**
 - What does SuSLik use as behavioral constraints? Structural constraint? Search strategy?
 - Elaborate on the difference between enumerative and deductive search. Can Synquid's search strategy also be seen as deductive?
-- Sec 5.1 introduces the *invertible rule* optimization. Why is the Frame rule not invertible?
+- Sec 5.1 introduces the *invertible rule* optimization. Why is the Frame rule not invertible? -->
 
-### Week 9: Graphics Programs
-Kevin Ellis, Daniel Ritchie, Armando Solar-Lezama, Josh Tenenbaum: 
+### Week 7: Graphics Programs
+Kevin Ellis, Daniel Ritchie, Armando Solar-Lezama, Josh Tenenbaum:
 [Learning to Infer Graphics Programs from Hand-Drawn Images](http://papers.nips.cc/paper/7845-learning-to-infer-graphics-programs-from-hand-drawn-images.pdf). NeurIPS'18
 
-**Questions:**
+<!-- **Questions:**
 - What does this paper's approach use as behavioral constraints? Structural constraint? Search strategy?
-- Compare their way of guiding search by probabilities with the one used in Euphony.
+- Compare their way of guiding search by probabilities with the one used in Euphony. -->
 
-### Week 10: GIM
+### Week 8: GIM
 Hila Peleg, Sharon Shoham, Eran Yahav:
 [Programming not only by example](https://arxiv.org/pdf/1710.01291.pdf). ICSE'18
 
-**Questions:**
+<!-- **Questions:**
 - What does GIM use as behavioral constraints? Structural constraint? Search strategy?
 - How can the results in Fig. 3 be used to explain the results in Fig. 4?
-- Give an example of two programs that cannot be separated by examples, where one would be a considerably better synthesis result than the other.
+- Give an example of two programs that cannot be separated by examples, where one would be a considerably better synthesis result than the other. -->
 
 <!--
 ### Week 3: FlashFill
@@ -144,7 +144,7 @@ Yaghmazadeh, Wang, Dillig, Dillig: [SQLizer: Query Synthesis from Natural Langua
 
 * What is the problem the paper is trying to solve? What are existing approaches to this problem?
 * What does SQLizer use as behavioral constraints? Structural constraints? Search strategy?
-* Discuss the following three ideas behind SQLizer and relate them to other synthesizers we have seen: 1) sketch generation via semantic parsing 2) quantitative type inhabitation and 3) sketch refinement. 
+* Discuss the following three ideas behind SQLizer and relate them to other synthesizers we have seen: 1) sketch generation via semantic parsing 2) quantitative type inhabitation and 3) sketch refinement.
 
 -->
 

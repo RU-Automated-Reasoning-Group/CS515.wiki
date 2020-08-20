@@ -134,4 +134,4 @@ This course is a comprehensive introduction to program synthesis: an emerging ar
 
 **There is no Piazza page for this course. To ask a question, use the issue tracker.**
 
-**We use [Sakai](https://sakai.rutgers.edu/) assignments and project submission and grading. There is no exam or quiz for this course.**
+**Use [Sakai](https://sakai.rutgers.edu/) assignments and project submission and grading. There is no exam or quiz for this course.**

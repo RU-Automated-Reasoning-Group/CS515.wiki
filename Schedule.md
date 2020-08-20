@@ -2,39 +2,39 @@
 
 |               | Class Topic / Reading Assignment | Project milestone |
 |:-------------:| ----- | :-------:|
-|1   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) [\[Synquid demo\]](http://comcom.csail.mit.edu/demos/#intersection)| |
+|1   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) | |
 |    |**Module I: Searching for Simple Programs** | |
-|2   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf) | | 
+|2   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf) | |
 |3  | Search space pruning: equivalence reduction, top-down constraint propagation. Condition abduction.<br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |
-|   | [EUSolver](Reading-List#week-2-eusolver) | | 
+|   | [EUSolver](Reading-List#week-2-eusolver) | |
 |4  | Search space prioritization. Probabilistic models of code. Learning to synthesize.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
 |   | | Teams |
 |5  | Synthesis framework demos | |
-|   | [Euphony](Reading-List#week-3-euphony) | | 
+|   | [Euphony](Reading-List#week-3-euphony) | |
 |6  | Synthesis framework demos| |
 |7  | Representation-based search: Version-Space Algebra, Finite Tree Automata, Type-Transition Nets.<br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
-|   | [BlinkFill](Reading-List#week-4-blinkfill) | | 
+|   | [BlinkFill](Reading-List#week-4-blinkfill) | |
 |8  | Stochastic search, MCMC.<br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | |
 |   | | Proposal |
 |9  | Constraint Solving: SAT, SMT.<br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
-|   | [Brahma](Reading-List#week-5-brahma) | | 
+|   | [Brahma](Reading-List#week-5-brahma) | |
 |10 | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | |
 |   |**Module II: Searching for Complex Programs** | |
 |11 | Specifications and guarantees. CEGIS.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) | |
-|   | [Sketch](Reading-List#week-6-sketch) | | 
+|   | [Sketch](Reading-List#week-6-sketch) | |
 |12 | Bounded constraint-based synthesis. Sketch.<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | |
 |13 | Unbounded verification of functional programs. Type Systems. Refinement types. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
-|   | [Synquid](Reading-List#week-7-synquid) | | 
+|   | [Synquid](Reading-List#week-7-synquid) | |
 |14 | Type-driven program synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
 |15 | Unbounded verification of imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
-|   | [SuSLik](Reading-List#week-8-suslik) | | 
+|   | [SuSLik](Reading-List#week-8-suslik) | |
 |16 | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) | |
 |   |**Module III: Applications of Synthesis** | |
 |17 | Overview: custom data structures, data wrangling, databases.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) |  |
-|   | [Graphics Programs](Reading-List#week-9-graphics-programs) | | 
+|   | [Graphics Programs](Reading-List#week-9-graphics-programs) | |
 |18 | Synthesis for inductive learning.  <br/>[\[Slides\]](../blob/master/lectures/Lecture16.pdf) | |
 |19 | User interaction in synthesis. | |
-|   | [GIM](Reading-List#week-10-gim) | | 
+|   | [GIM](Reading-List#week-10-gim) | |
 |20 | User interaction in synthesis.| |
 |21 | *Project Presentations*.| Presentation |
 |   | | Report |
