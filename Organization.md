@@ -3,11 +3,11 @@ This course consists of lectures, reading and reviewing research papers, and a f
 ## Grading
 
 * Paper reviews: 30%
-  * 6 papers (out of 8), 5% each
+  * 6 ~ 8 papers
 * Paper presentation: 10%
-  * 1h presentation of a recent paper.
+  * lead the discussion of a recent paper about synthesis.
 * Programming assignments: 30%
-  * 3 assignments, 10% each
+  * 3 assignments
 * Final Project: 30%
   * 1-page project proposal: 5%
   * Project presentation: 10%
