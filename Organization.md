@@ -5,7 +5,7 @@ This course consists of lectures, reading and reviewing research papers, and a f
 * Paper reviews: 30%
   * 6 ~ 8 papers
 * Paper presentation: 10%
-  * lead the discussion of a recent paper about synthesis.
+  * lead the discussion of a paper from the reading list.
 * Programming assignments: 30%
   * 3 assignments
 * Final Project: 30%
