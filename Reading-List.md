@@ -1,4 +1,4 @@
-## Required Reading
+## Required Reading (not for paper presentation)
 
 ### Week 2: EUSolver
 Rajeev Alur, Arjun Radhakrishna, Abhishek Udupa: [Scaling Enumerative Program Synthesis via Divide and Conquer](https://arjunradhakrishna.github.io/publications/tacas2017.pdf). TACAS'17
@@ -149,7 +149,7 @@ Yaghmazadeh, Wang, Dillig, Dillig: [SQLizer: Query Synthesis from Natural Langua
 -->
 
 
-## Recommended Reading
+## Recommended Reading (for paper presentation)
 
 ### Week 1
 
