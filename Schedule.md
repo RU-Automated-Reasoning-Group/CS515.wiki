@@ -2,7 +2,8 @@
 
 |               | Class Topic / Reading Assignment | Project milestone |
 |:-------------:| ----- | :-------:|
-|1   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) | |
+|0   |**Course Logistics:** What is program synthesis? Course Structures.<br/>[\[Slides\]](../blob/master/lectures/Lecture00.pdf) | |
+|1   |**Course Overview:** Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) | |
 |    |**Module I: Searching for Simple Programs** | |
 |2   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf) | |
 |3  | Search space pruning: equivalence reduction, top-down constraint propagation. Condition abduction.<br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |
