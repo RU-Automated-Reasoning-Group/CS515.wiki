@@ -3,10 +3,10 @@
 ### Week 2: EUSolver
 Rajeev Alur, Arjun Radhakrishna, Abhishek Udupa: [Scaling Enumerative Program Synthesis via Divide and Conquer](https://arjunradhakrishna.github.io/publications/tacas2017.pdf). TACAS'17
 
-<!-- **Questions:**
+**Questions:**
 - What does EUSolver use as behavioral constraints? Structural constraint? Search strategy?
 - What are the main two pruning/decomposition techniques EUSolver uses to speed up the search? What enables these techniques?
-- What would a naive alternative to decision tree learning be for synthesizing branch conditions? What are the disadvantages of this alternative? -->
+- What would a naive alternative to decision tree learning be for synthesizing branch conditions? What are the disadvantages of this alternative?
 
 ### Week 3: Euphony
 
