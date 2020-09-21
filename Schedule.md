@@ -2,11 +2,11 @@
 
 |               | Class Topic / Reading Assignment | Project milestone |
 |:-------------:| ----- | :-------:|
-|0   |**Course Logistics:** What is program synthesis? Course Structures.<br/>[\[Slides\]](../blob/master/lectures/Lecture00.pdf) | |
+|0   |**Course Logistics:** What is program synthesis? Course Structures.<br/>[\[Slides\]](../blob/master/lectures/Lecture00.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/9cuCYi3jzcFkFawqt1slwsosKDMwOs6j47nBHnJM526S16PsWunexMtILnjoogA8.ZgUZvixouu43P4ir) | |
 |1   |**Course Overview:** Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/9cuCYi3jzcFkFawqt1slwsosKDMwOs6j47nBHnJM526S16PsWunexMtILnjoogA8.ZgUZvixouu43P4ir) | |
 |    |**Module I: Searching for Simple Programs** | |
-|2   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf) | |
-|3  | Search space pruning: equivalence reduction, top-down constraint propagation. Condition abduction.<br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |
+|2   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/V83Wx8P32XmyTzWQglsHnFdYU0uRqV7CmdQU7KEQDRAAVHyrxTkY2dMI1FgfAg.jDe3Hhgpkq10S_BF) | |
+|3  | Search space pruning: equivalence reduction, top-down constraint propagation. Condition abduction.<br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/V83Wx8P32XmyTzWQglsHnFdYU0uRqV7CmdQU7KEQDRAAVHyrxTkY2dMI1FgfAg.jDe3Hhgpkq10S_BF) | |
 |   | [EUSolver](Reading-List#week-2-eusolver) | |
 |4  | Search space prioritization. Probabilistic models of code. Learning to synthesize.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
 |   | | Teams |
