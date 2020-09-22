@@ -8,7 +8,7 @@
 |2   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/KI1kjS7W2a_rbgJI887IR-auV5paGE5tdZw4GCegT1JplmhPTLV1kcg1kjmQBwg1.1TwQiLjDtX8Bt_w2) | |
 |3  | Search space pruning: equivalence reduction, top-down constraint propagation. Condition abduction.<br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/KI1kjS7W2a_rbgJI887IR-auV5paGE5tdZw4GCegT1JplmhPTLV1kcg1kjmQBwg1.1TwQiLjDtX8Bt_w2) | |
 |   | [EUSolver](Reading-List#week-2-eusolver) | |
-|   | **Assignment 1 Released:**[\[HW1\]](../blob/master/hw1/) 
+|   | **Assignment 1 Released:** [\[HW1\]](../blob/master/hw1/) 
 |4  | Search space prioritization. Probabilistic models of code. Learning to synthesize.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/qf2DmT4qeQ4s1nd-5DiL7rSt3a_V_Lua2pKgLzEWjCnUtPrSda5L76NquDRXHI4W.0SY356g8ebb5DOL8) | |
 |   | [Euphony](Reading-List#week-3-euphony) | |
 |5  | Representation-based search: Version-Space Algebra, Finite Tree Automata, Type-Transition Nets.<br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
