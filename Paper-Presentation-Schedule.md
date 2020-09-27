@@ -1,0 +1,6 @@
+**The schedule is tentative for now.**
+
+Pranay Neelagiri. Component-based synthesis for complex APIs. POPL’17.
+Steven Yuan. Generalized Data Structure Synthesis. ICSE'18.
+Chaoji Zuo. Program synthesis using conflict-driven learning. PLDI'18.
+Shoumyo Chakravorti. Type-and-example-directed program synthesis. PLDI'15.
