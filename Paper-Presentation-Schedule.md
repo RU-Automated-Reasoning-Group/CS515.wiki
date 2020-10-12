@@ -10,4 +10,6 @@ Shoumyo Chakravorti. Type-and-example-directed program synthesis. PLDI'15.
 
 Wenjie Qiu. FrAngel: Component-Based Synthesis with Control Structures. POPL'19.
 
+Vilina Ong. Recursive Program Synthesis. CAV'13.
+
 **Please send me an email about your paper preference.**
