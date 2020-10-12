@@ -11,11 +11,11 @@
 |4  | Search space prioritization. Probabilistic models of code. Learning to synthesize.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/qf2DmT4qeQ4s1nd-5DiL7rSt3a_V_Lua2pKgLzEWjCnUtPrSda5L76NquDRXHI4W.0SY356g8ebb5DOL8) | |
 |   | [Euphony](Reading-List#week-3-euphony) | |
 |   | **Assignment 1 Released:** [\[HW1\]](../blob/master/hw1/) 
-|5  | Representation-based search: Version-Space Algebra, Finite Tree Automata, Type-Transition Nets.<br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
+|5  | Representation-based search: Version-Space Algebra, Finite Tree Automata, Type-Transition Nets.<br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/LQzj6TmSvKj5qJPHi2U0LuuEYEsItifjW2i5zVgf4yQi4FVih1RLYty67jrfkco.TI2byHLAPbH-JSWd) | |
 |   | [BlinkFill](Reading-List#week-4-blinkfill) | |
-|6  | Stochastic search, MCMC.<br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | |
+|6  | Stochastic search, MCMC.<br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/Tt5T391hBHjRsfstwefeqqcygDDOgA0bVh4fAZrNxOdJsRBPrcBRu7ju2UQuvfAQ.jd01b7AInD4_lD-f)  | |
 |   | | Proposal |
-|7  | Constraint Solving: SAT, SMT.<br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
+|7  | Constraint Solving: SAT, SMT.<br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/Tt5T391hBHjRsfstwefeqqcygDDOgA0bVh4fAZrNxOdJsRBPrcBRu7ju2UQuvfAQ.jd01b7AInD4_lD-f) | |
 |   | [Brahma](Reading-List#week-5-brahma) | |
 |8  | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | |
 |   |**Module II: Searching for Complex Programs** | |
