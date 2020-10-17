@@ -12,4 +12,6 @@ Wenjie Qiu. FrAngel: Component-Based Synthesis with Control Structures. POPL'19.
 
 Vilina Ong. Recursive Program Synthesis. CAV'13.
 
+Shufan Zhang. Programmatically Interpretable Reinforcement Learning. ICML'18.
+
 **Please send me an email about your paper preference.**
