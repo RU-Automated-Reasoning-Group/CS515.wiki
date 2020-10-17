@@ -137,7 +137,3 @@ This course is a comprehensive introduction to program synthesis: an emerging ar
 **Use [Canvas](https://rutgers.instructure.com/courses/72813/) for assignments/project submission and grading. There is no exam or quiz for this course.**
 
 **The course borrows some of the materials from Nadia Polikarpova, Peter Müller, Swarat Chaudhuri and Xinyu Wang.
-
-KC Sivaramakrishnan
-Sorin Lerner
-Michael Hicks
