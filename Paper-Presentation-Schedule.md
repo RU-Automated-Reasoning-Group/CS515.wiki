@@ -14,12 +14,10 @@ Vilina Ong. Recursive Program Synthesis. CAV'13.
 
 Shufan Zhang. Programmatically Interpretable Reinforcement Learning. ICML'18.
 
-Shushen Song.
+Shushen Song. Unsupervised Learning by Program Synthesis? NeurIPS'15.
 
-MOHIT SAGAR.
+MOHIT SAGAR. Oracle-guided component-based program synthesis? ICSE’10.
 
-Guofeng Cui.
+Guofeng Cui. Library Learning for Neurally-Guided Bayesian Program Induction? Neurips'18.
 
-Yanshi Luo.
-
-**Please send me an email about your paper preference.**
+Yanshi Luo. PHOG: Probabilistic Model for Code? ICML’16.
