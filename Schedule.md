@@ -17,9 +17,9 @@
 |   | | Proposal |
 |7  | Constraint Solving: SAT, SMT.<br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/Tt5T391hBHjRsfstwefeqqcygDDOgA0bVh4fAZrNxOdJsRBPrcBRu7ju2UQuvfAQ.jd01b7AInD4_lD-f) | |
 |   | [Brahma](Reading-List#week-5-brahma) | |
-|8  | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | |
+|8  | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/v2XT3vSaAN32U7G7xseT7jnG8chCbOzHKMJcokerzv001xDs97HouzgZ0thmfsgK.wqRGwdnCz5uaEq25) | |
 |   |**Module II: Searching for Complex Programs** | |
-|9  | Specifications and guarantees. CEGIS.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) | |
+|9  | Specifications and guarantees. CEGIS.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/v2XT3vSaAN32U7G7xseT7jnG8chCbOzHKMJcokerzv001xDs97HouzgZ0thmfsgK.wqRGwdnCz5uaEq25) | |
 |   | [Sketch](Reading-List#week-6-sketch) | |
 |10 | Bounded constraint-based synthesis. Sketch.<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | |
 |11 | Unbounded verification of imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
