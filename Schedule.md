@@ -30,8 +30,5 @@
 |14 | Overview: custom data structures, data wrangling, databases.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) |  |
 |   | [Graphics Programs](Reading-List#week-9-graphics-programs) | |
 |15 | Synthesis for inductive learning.  <br/>[\[Slides\]](../blob/master/lectures/Lecture16.pdf) | |
-|16 | User interaction in synthesis. | |
-|   | [GIM](Reading-List#week-10-gim) | |
-|17 | User interaction in synthesis.| |
-|18 | *Project Presentations*.| Presentation |
+|16 | *Project Presentations*.| Presentation |
 |   | | Report |
