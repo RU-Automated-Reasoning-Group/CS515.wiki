@@ -22,18 +22,16 @@
 |9  | Specifications and guarantees. CEGIS.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) | |
 |   | [Sketch](Reading-List#week-6-sketch) | |
 |10 | Bounded constraint-based synthesis. Sketch.<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | |
-|11 | Unbounded verification of functional programs. Type Systems. Refinement types. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
+|11 | Unbounded verification of imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
+|12 | Unbounded verification of functional programs. Type Systems. Refinement types. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
 |   | [Synquid](Reading-List#week-7-synquid) | |
-|12 | Type-driven program synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
-|13 | Unbounded verification of imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
-|   | [SuSLik](Reading-List#week-8-suslik) | |
-|14 | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) | |
+|13 | Type-driven program synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
 |   |**Module III: Applications of Synthesis** | |
-|15 | Overview: custom data structures, data wrangling, databases.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) |  |
+|14 | Overview: custom data structures, data wrangling, databases.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) |  |
 |   | [Graphics Programs](Reading-List#week-9-graphics-programs) | |
-|16 | Synthesis for inductive learning.  <br/>[\[Slides\]](../blob/master/lectures/Lecture16.pdf) | |
-|17 | User interaction in synthesis. | |
+|15 | Synthesis for inductive learning.  <br/>[\[Slides\]](../blob/master/lectures/Lecture16.pdf) | |
+|16 | User interaction in synthesis. | |
 |   | [GIM](Reading-List#week-10-gim) | |
-|18 | User interaction in synthesis.| |
-|21 | *Project Presentations*.| Presentation |
+|17 | User interaction in synthesis.| |
+|18 | *Project Presentations*.| Presentation |
 |   | | Report |
