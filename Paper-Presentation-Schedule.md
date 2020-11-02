@@ -2,8 +2,6 @@
 
 **Nov 2**
 
-Shoumyo Chakravorti. Type-and-example-directed program synthesis. PLDI'15.
-
 Chaoji Zuo. Program synthesis using conflict-driven learning. PLDI'18.
 
 Shufan Zhang. Programmatically Interpretable Reinforcement Learning. ICML'18.
@@ -17,6 +15,8 @@ Pranay Neelagiri. Component-based synthesis for complex APIs. POPL’17.
 Wenjie Qiu. FrAngel: Component-Based Synthesis with Control Structures. POPL'19.
 
 **Nov 16**
+
+Shoumyo Chakravorti. Type-and-example-directed program synthesis. PLDI'15.
 
 Vilina Ong. Recursive Program Synthesis. CAV'13.
 
