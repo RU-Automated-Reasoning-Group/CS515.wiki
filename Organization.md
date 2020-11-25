@@ -2,16 +2,15 @@ This course consists of lectures, reading and reviewing research papers, and a f
 
 ## Grading
 
-* Paper reviews: 30%
-  * 6 ~ 8 papers
-* Paper presentation: 10%
+* Paper review: 5%
+* Paper presentation: 25%
   * lead the discussion of a paper from the reading list.
 * Programming assignments: 30%
-  * 3 assignments
-* Final Project: 30%
-  * 1-page project proposal: 5%
+  * 2 assignments
+* Final Project: 40%
+  * 1-page project proposal: 10%
   * Project presentation: 10%
-  * Final code & report: 15%
+  * Final code & report: 20%
 
 ## Assignment late penalties
 
