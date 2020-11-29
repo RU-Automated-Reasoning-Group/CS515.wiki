@@ -26,9 +26,5 @@
 |12 | Unbounded verification of functional programs. Type Systems. Refinement types. <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf)[\[Video1\]](https://rutgers.zoom.us/rec/share/qGpRMurCy8YS7eF8Yjbi9WFsA6f519BspYs6lTYnnPvsUSkLx0V10kk2qTW_YO2Q.3YKSrD6CsPJeuJZO)[\[Video2\]](https://rutgers.zoom.us/rec/share/N0qNXkzEtaLcbZfjOJs68TbH13kPKjLpz100XdwSOHUApSxREUgWrD6IPagh77U3.-H2twCGMhwENsCAH) | | | |
 |   | [Synquid](Reading-List#week-7-synquid) | |
 |13 | Type-driven program synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
-|   |**Module III: Applications of Synthesis** | |
-|14 | Overview: custom data structures, data wrangling, databases.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) |  |
-|   | [Graphics Programs](Reading-List#week-9-graphics-programs) | |
-|15 | Synthesis for inductive learning.  <br/>[\[Slides\]](../blob/master/lectures/Lecture16.pdf) | |
-|16 | *Project Presentations*.| Presentation |
+|   | *Project Presentations*.| Presentation |
 |   | | Report |
