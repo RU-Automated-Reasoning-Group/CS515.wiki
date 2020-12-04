@@ -26,5 +26,6 @@
 |12 | Unbounded verification of functional programs. Type Systems. Refinement types. <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf)[\[Video1\]](https://rutgers.zoom.us/rec/share/qGpRMurCy8YS7eF8Yjbi9WFsA6f519BspYs6lTYnnPvsUSkLx0V10kk2qTW_YO2Q.3YKSrD6CsPJeuJZO)[\[Video2\]](https://rutgers.zoom.us/rec/share/N0qNXkzEtaLcbZfjOJs68TbH13kPKjLpz100XdwSOHUApSxREUgWrD6IPagh77U3.-H2twCGMhwENsCAH) | | | |
 |   | [Synquid](Reading-List#week-7-synquid) | |
 |13 | Type-driven program synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
+|   | Wrapup.  <br/>[\[Slides\]](../blob/master/lectures/Wrapup.pdf) | |
 |   | *Project Presentations*.| Presentation |
 |   | | Report |
