@@ -21,6 +21,7 @@
 |   |**Module II: Searching for Complex Programs** | |
 |9  | Specifications and guarantees. CEGIS.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/v2XT3vSaAN32U7G7xseT7jnG8chCbOzHKMJcokerzv001xDs97HouzgZ0thmfsgK.wqRGwdnCz5uaEq25) | |
 |   | [Sketch](Reading-List#week-6-sketch) | |
+|   | **Assignment 2 Released:** [\[HW2\]](../blob/master/hw2/
 |10 | Bounded constraint-based synthesis. Sketch.<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/Cn9aJcqNcZs6dHy8MThS1OpOuDcuI_KU80BBSLwY5ijFH8ehXjw0TXLB6zRHY2qQ.30yxIcqfsCQg-Qyw) | |
 |11 | Unbounded verification of imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf)[\[Video\]](https://rutgers.zoom.us/rec/share/JjaqpBoU_eWz4YiGnCd108NhQYSuLijFJEfbOhjdaUfIcfCUY5fLMz04MNIvZ5aH.h7xX_vZ_ijaNSf-P) | |
 |12 | Unbounded verification of functional programs. Type Systems. Refinement types. <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf)[\[Video1\]](https://rutgers.zoom.us/rec/share/qGpRMurCy8YS7eF8Yjbi9WFsA6f519BspYs6lTYnnPvsUSkLx0V10kk2qTW_YO2Q.3YKSrD6CsPJeuJZO)[\[Video2\]](https://rutgers.zoom.us/rec/share/N0qNXkzEtaLcbZfjOJs68TbH13kPKjLpz100XdwSOHUApSxREUgWrD6IPagh77U3.-H2twCGMhwENsCAH) | | | |
