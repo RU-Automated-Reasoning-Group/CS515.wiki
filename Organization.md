@@ -18,16 +18,6 @@ We are flexible about submitting assignments late. Unless otherwise specified, a
 
 Late penalties may be avoided or reduced by obtaining an extension on the assignment. However, any extensions must be approved by the instructor at least two days before the due date—last-minute extensions will not be granted except in exceptional circumstances. Extension requests should be made via email; copying all group members on the request. They should include a description of why an extension is being requested.
 
-## Paper Reviews
-
-Most work in this class consists of reading research papers. We will cover one paper per week. For each paper, you are required to write a review.
-
-#### Content
-A review should start with a short, neutral summary of the paper (1-2 paragraphs), followed by a list of paper's main contributions/insights, and a list of its limitations. Finally, answer specific questions posted for this paper on the syllabus page (if any). Our goal is to get you to think deeply and critically about the paper, not to test you. You won’t be graded on the correctness of your reviews; any non-trivial review will get you 5%.
-
-#### Logistics
-The reviews must be submitted through the EasyChair conference management system. You will receive a Program Committee invitation from the system once you sign up for the course. To be able to submit reviews through EasyChair, you have to associate your EasyChair account with the email address used for the Program Committee invitation (@rutgers.edu). You will then be able to login as "PC member" instead of "Author" and see your review assignment under "Review -> My Papers". 
-
 ## Final Project
 
 The goal of the project is to gain an in-depth understanding of the techniques presented in the course by re-implementing them, applying them to a new domain, or extending them. A list of possible project topics is available [[here|Project Ideas]]. You can also suggest your own project, pending instructor approval. If you are already working on a research project that fits the theme of this course, feel free to use this as your final project (but please let us know).
