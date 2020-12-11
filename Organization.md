@@ -20,7 +20,7 @@ Late penalties may be avoided or reduced by obtaining an extension on the assign
 
 ## Final Project
 
-The goal of the project is to gain an in-depth understanding of the techniques presented in the course by re-implementing them, applying them to a new domain, or extending them. A list of possible project topics is available [[here|Project Ideas]]. You can also suggest your own project, pending instructor approval. If you are already working on a research project that fits the theme of this course, feel free to use this as your final project (but please let us know).
+The goal of the project is to gain an in-depth understanding of the techniques presented in the course by re-implementing them, applying them to a new domain, or extending them. A list of possible project topics is available [[here|Final Project Ideas and Examples]]. You can also suggest your own project, pending instructor approval. If you are already working on a research project that fits the theme of this course, feel free to use this as your final project (but please let us know).
 
 Projects are expected to be done in teams of **one or two**. The scope of the project should be commensurate with the size of the team and whether this is a cross-project for multiple courses. 
 
